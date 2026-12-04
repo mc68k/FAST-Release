@@ -8,18 +8,19 @@
 
 FAST opens *Alien: Isolation*'s sound banks so you can listen to every sound and voice line, replace them with your own, change subtitles and tune the game's reverbs, without unpacking anything by hand. It writes the game's own formats directly, keeps the original of every file it changes, and can put everything back.
 
-> **FAST is alpha software.** Back up your game's `DATA\SOUND` and `DATA\TEXT` folders before editing.
+> **FAST is alpha software.** Back up your game's `DATA\SOUND`, `DATA\TEXT` and `DATA\GLOBAL` folders before editing.
 
 ## Features
 
 - **Listen and export.** Every sound and voice line in the game, with its original file name, subtitle, size and volume. Export as WAV.
 - **Replace sounds and voice lines** with your own WAV, OGG, FLAC or MP3. FAST converts them to the game's Wwise Vorbis format, keeps subtitle timing, and can trim, fade and match the original's loudness. Drag a file onto the window to replace.
 - **Mix samples into a sound.** Keep the game's sound and lay your own audio into it: radio static under a line, an extra hiss on the alien, a different word in a sentence. Each sample is a block on a lane that you move, trim, fade and set the volume of; it mixes in, or takes the place of what's under it with a smooth crossfade. Looping sounds stay seamless.
+- **Lip sync.** Replace a voice line spoken on screen and the speaker's mouth moves to your new recording: FAST lines it up with the line's subtitle, word by word, and moves the mouth and jaw the way the game's own lines move.
 - **Subtitles.** Read every subtitle in all nine languages, search lines by what's said, give a line another subtitle or your own text, and move lines between missions with their subtitles.
 - **Reverbs and effects.** Change the game's room reverbs with plain sliders (length, room size, how much reverb), edit EQ, delay, compressor and the radio distortion, or give a room a recorded convolution reverb, designed in FAST or from your own impulse response.
 - **Find anything.** Search every bank for a sound or event by name or ID, and dig up audio the game never uses.
 - **DLC maps.** The DLC maps' sound packages are listed and editable like any other bank.
-- **Share your work as a mod.** Mods → Export my changes as a mod… packs everything you changed into one small `.fastmod` file: only the changed parts, so a replaced voice line makes a mod of a few KB. Import other people's mods into your own work; the Changes panel shows which change came from which mod, and takes a mod back out.
+- **Share your work as a mod.** Mods → Export my changes as a mod… packs everything you changed into one small `.fastmod` file: only the changed parts, so a replaced voice line (with its lip sync) makes a mod of a few KB. Import other people's mods into your own work; the Changes panel shows which change came from which mod, and takes a mod back out.
 - **FAST Mod Installer** for players: a small separate program that puts `.fastmod` mods on the game and takes them off again. It finds the game, checks it's the version the mod was made for, keeps the originals, handles several mods at once (and asks when two change the same sound), and leaves nothing behind when the last one comes off.
 - **Undo anything.** The Changes panel lists every change down to the setting, and restores the originals, one change or all of them.
 - **Guided tours.** Help → Show me how walks you through your first changes on your own game files, each with an Undo at the end.
@@ -52,6 +53,6 @@ Please [open an issue](https://github.com/mc68k/FAST-Release/issues/new/choose).
 
 FAST is made by **DougTheSquirrel**. Thanks to Matt Filer for OpenCAGE and the sound names.
 
-FAST uses [Qt](https://www.qt.io/) (LGPL v3), [vgmstream](https://github.com/vgmstream/vgmstream), [libogg and libvorbis](https://xiph.org/), [dr_flac and dr_mp3](https://github.com/mackron/dr_libs), [miniz](https://github.com/richgel999/miniz), [JSON for Modern C++](https://github.com/nlohmann/json), and the GCC and MinGW-w64 runtime libraries. Their licenses are in the `licenses` folder of every download.
+FAST uses [Qt](https://www.qt.io/) (LGPL v3), [vgmstream](https://github.com/vgmstream/vgmstream), [libogg and libvorbis](https://xiph.org/), [dr_flac and dr_mp3](https://github.com/mackron/dr_libs), [miniz](https://github.com/richgel999/miniz), [PocketSphinx](https://github.com/cmusphinx/pocketsphinx), [JSON for Modern C++](https://github.com/nlohmann/json), and the GCC and MinGW-w64 runtime libraries. Their licenses are in the `licenses` folder of every download.
 
 FAST is a fan-made tool and is not affiliated with or endorsed by the makers of *Alien: Isolation* or Wwise. *Alien: Isolation* and Wwise are the property of their respective owners.
