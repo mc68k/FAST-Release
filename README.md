@@ -13,7 +13,7 @@ FAST opens *Alien: Isolation*'s sound banks so you can listen to every sound and
 ## Features
 
 - **Listen and export.** Every sound and voice line in the game, with its original file name, subtitle, size and volume. Export as WAV.
-- **Replace sounds and voice lines** with your own WAV, OGG, FLAC or MP3. FAST converts them to the game's Wwise Vorbis format, keeps subtitle timing, and can trim, fade and match the original's loudness. Drag a file onto the window to replace.
+- **Replace sounds and voice lines** with your own WAV, OGG, FLAC or MP3. FAST converts them to the game's Wwise Vorbis format, keeps the line's subtitle (the game's or one you gave it) and its timing, and can trim, fade and match the original's loudness. Drag a file onto the window to replace.
 - **Mix samples into a sound.** Keep the game's sound and lay your own audio into it: radio static under a line, an extra hiss on the alien, a different word in a sentence. Each sample is a block on a lane that you move, trim, fade and set the volume of; it mixes in, or takes the place of what's under it with a smooth crossfade. Looping sounds stay seamless.
 - **Lip sync.** Replace a voice line spoken on screen and the speaker's mouth moves to your new recording: FAST lines it up with the line's subtitle, word by word, and moves the mouth and jaw the way the game's own lines move.
 - **Subtitles.** Read every subtitle in all nine languages, search lines by what's said, give a line another subtitle or your own text, and move lines between missions with their subtitles.
